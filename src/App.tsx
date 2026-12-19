@@ -554,7 +554,7 @@ function App() {
         </footer>
 
         <a className="mobile-call" href={`tel:${phone}`} data-testid="mobile-call">
-          <Phone size={18} aria-hidden="true" /> Zavolat {phoneDisplay}
+          <Phone size={15} aria-hidden="true" /> Zavolat {phoneDisplay}
         </a>
       </>
     </ErrorBoundary>
